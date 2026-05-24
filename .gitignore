@@ -1,0 +1,11 @@
+# Compiled bytecode
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.iml
